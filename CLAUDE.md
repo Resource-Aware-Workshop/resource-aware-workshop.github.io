@@ -8,7 +8,9 @@ The homepage for the **NeurIPS 2026 Workshop on Resource-Aware Agentic AI**: a s
 
 The remote is `git@github.com:Resource-Aware-Workshop/resource-aware-workshop.github.io.git`. An org `*.github.io` repo publishes from the default branch root, so **pushing to `main` deploys**. `.nojekyll` disables Jekyll processing so `assets/` is served verbatim.
 
-Page content comes from the workshop proposal at `../neurips_workshop_proposal/proposal.tex` (summary, topic list, submission timeline, organizer list). Treat that file as the source of truth when updating copy, and do not invent details it does not state. Speakers, panelists, the schedule, and the OpenReview link are deliberately "to be announced" on the live page, even though the proposal names four confirmed speakers.
+Page content comes from the workshop proposal at `../neurips_workshop_proposal/proposal.tex` (summary, topic list, submission timeline, organizer list). Treat that file as the source of truth when updating copy, and do not invent details it does not state. The speakers, talk titles and schedule do not come from the proposal: they come from the organizers' Notion page "RAAAI @ NeurIPS 2026: Invited Speaker Status" and the speakers' confirmation emails.
+
+Every invited speaker is labeled **"Keynote"**, in the Speakers section and in the schedule. Never label one speaker differently from the others (for example "Keynote" for one and "Invited Talk" for the rest), since speakers read that as a ranking.
 
 Where the NeurIPS 2026 acceptance email supersedes the proposal, the email wins: location is **Atlanta**, the workshop is on **December 13, 2026** (a Sunday; NeurIPS assigned the day out of the December 12-13 Atlanta window), and the **mandatory** accept/reject notification date is **September 29, 2026** rather than the proposal's September 28.
 
@@ -34,7 +36,7 @@ Layer breakdown:
 
 - `assets/vendor/` — Bootstrap 5.3, AOS (scroll animations), Swiper, GLightbox, bootstrap-icons, php-email-form. Unmodified third-party drops. Never edit these.
 - `assets/css/style.css` — the theme stylesheet, and the **only** CSS file `index.html` links. Section backgrounds, `#hero`, `#header`, `.speaker`, and `.section-with-bg` are defined here.
-- Inline `<style>` in the `index.html` `<head>` — page-specific overrides layered on the theme: `.schedule-table`, `.tba-note`, and the 150px circular crops for `#organizers` and `#speakers` images.
+- Inline `<style>` in the `index.html` `<head>` — page-specific overrides layered on the theme: `.schedule-table`, the italic `.talk-title` line on speaker cards, and the 150px circular crops for `#organizers` and `#speakers` images (speaker crops anchor to the top of the photo so faces in tall portraits stay in frame).
 - `assets/js/main.js` — stock BootstrapMade "TheEvent" theme JS: scrollspy, smooth-scroll with header offset, mobile nav toggle, back-to-top, AOS init, Swiper/GLightbox init. It also carries handlers for theme features this site does not use (gallery slider, buy-ticket modal); they no-op when the markup is absent.
 
 The visual theme is BootstrapMade "TheEvent". Sass sources are not included (`assets/scss/Readme.txt` says they are pro-only), so **all styling changes are hand-edited CSS**.
@@ -59,7 +61,7 @@ Sections live inside `<main id="main">` and follow a strict pattern. Breaking it
 </div>
 ```
 
-Add or remove people by duplicating or deleting one `col-*` block. Photos go in `assets/img/{speakers,organizers}/` named `first_last.jpg`, taken from each person's own homepage where they have one. Images are cropped to circles by CSS, not by the file, so any roughly square photo works, but a portrait with the face off-center gets cropped badly (Yuxuan Lu's is the current example).
+Speaker cards add one more line after the affiliation, `<p class="talk-title">Talk title</p>`. Keep the speakers in program order so the cards match the schedule. Add or remove people by duplicating or deleting one `col-*` block. Photos go in `assets/img/{speakers,organizers}/` named `first_last.jpg`, taken from each person's own homepage where they have one. Images are cropped to circles by CSS, not by the file, so any roughly square photo works, but a portrait with the face off-center gets cropped badly (Yuxuan Lu's is the current example).
 
 Keep the organizer grid as **one** `<div class="row justify-content-center">`; splitting people across two `row` divs gives a ragged layout. Pick the `col-lg-*` value to suit the roster size so the last row is full or close to it, rather than leaving a single orphan card: `col-lg-4` (3-up) for six people, `col-lg-3` (4-up) for seven. Below the `lg` breakpoint the cards are 2-up regardless.
 

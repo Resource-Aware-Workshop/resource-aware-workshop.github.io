@@ -70,8 +70,17 @@
       width: 150px;
       height: 150px;
       object-fit: cover;
+      object-position: top;
       border-radius: 50%;
       margin-bottom: 15px;
+    }
+    #speakers .speaker p {
+      margin-bottom: 6px;
+    }
+    #speakers .speaker .talk-title {
+      font-style: italic;
+      font-size: 0.95em;
+      margin-bottom: 30px;
     }
 
     /* Text logo: the theme default is 36px uppercase, too wide next to this nav. */
@@ -83,13 +92,6 @@
       #header #logo h1 {
         font-size: 17px;
       }
-    }
-
-    .tba-note {
-      text-align: center;
-      font-size: 1.2em;
-      color: #6c757d;
-      padding: 30px 0;
     }
   </style>
   </head>
@@ -245,9 +247,52 @@
     <section id="speakers" class="section-with-bg">
       <div class="container" data-aos="fade-up">
         <div class="section-header">
-          <h2>Speakers and Panelists</h2>
+          <h2>Keynote Speakers</h2>
         </div>
-        <p class="tba-note">To be announced.</p>
+
+        <!-- One row; col-lg with no width puts all five cards on one line on large screens. -->
+        <div class="row justify-content-center">
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100" style="text-align: center;">
+              <img src="assets/img/speakers/jason_cong.jpg" alt="Jason Cong" class="img-fluid">
+              <br><a href="https://vast.cs.ucla.edu/people/faculty/jason-cong" target="_blank" rel="noopener noreferrer" style="font-size: 1.2em; color: #00356B;">Jason Cong</a></br>
+              <p>UCLA</p>
+              <p class="talk-title">Efficient Inference in the Agentic Era: From Model to Silicon</p>
+            </div>
+          </div>
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="150" style="text-align: center;">
+              <img src="assets/img/speakers/huan_sun.jpg" alt="Huan Sun" class="img-fluid">
+              <br><a href="https://cse.osu.edu/people/sun.397" target="_blank" rel="noopener noreferrer" style="font-size: 1.2em; color: #00356B;">Huan Sun</a></br>
+              <p>The Ohio State University</p>
+              <p class="talk-title">Loops Might Be the Next Dimension of Scaling: Generalization, Adaptive Computation, and Attention Residuals in Looped Transformers</p>
+            </div>
+          </div>
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="200" style="text-align: center;">
+              <img src="assets/img/speakers/wei_xu.jpg" alt="Wei Xu" class="img-fluid">
+              <br><a href="https://cocoxu.github.io/" target="_blank" rel="noopener noreferrer" style="font-size: 1.2em; color: #00356B;">Wei Xu</a></br>
+              <p>Georgia Tech</p>
+              <p class="talk-title">TL;DR for LLMs: Agent Meets Checklist for Long-Context Tasks</p>
+            </div>
+          </div>
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="250" style="text-align: center;">
+              <img src="assets/img/speakers/chenyang_zhao.jpg" alt="Chenyang Zhao" class="img-fluid">
+              <br><a href="https://zhaochenyang20.github.io/Chayenne/" target="_blank" rel="noopener noreferrer" style="font-size: 1.2em; color: #00356B;">Chenyang Zhao</a></br>
+              <p>RadixArk</p>
+              <p class="talk-title">Serving Omni-Modal Models at Scale: Systems Design and Lessons from SGLang Omni</p>
+            </div>
+          </div>
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="300" style="text-align: center;">
+              <img src="assets/img/speakers/pan_lu.jpg" alt="Pan Lu" class="img-fluid">
+              <br><a href="https://lupantech.github.io/" target="_blank" rel="noopener noreferrer" style="font-size: 1.2em; color: #00356B;">Pan Lu</a></br>
+              <p>Stanford University</p>
+              <p class="talk-title">Building Modular AI Agents for Scientific Discovery</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -255,8 +300,29 @@
       <div class="container" data-aos="fade-up">
         <div class="section-header">
           <h2>Schedule</h2>
+          <p>Sunday, December 13, 2026 &middot; Room C201 &middot; All times Eastern (EST)</p>
         </div>
-        <p class="tba-note">To be announced.</p>
+        <table class="schedule-table">
+          <thead>
+            <tr><th>Time</th><th>Session</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>8:20&ndash;8:25 AM</td><td>Opening Remarks</td></tr>
+            <tr><td>8:25&ndash;9:00 AM</td><td><b>Keynote: Jason Cong</b> (UCLA)<br><i>Efficient Inference in the Agentic Era: From Model to Silicon</i></td></tr>
+            <tr><td>9:00&ndash;9:30 AM</td><td>Coffee Break</td></tr>
+            <tr><td>9:30&ndash;10:30 AM</td><td>Poster Session I</td></tr>
+            <tr><td>10:30&ndash;11:05 AM</td><td><b>Keynote: Huan Sun</b> (The Ohio State University)<br><i>Loops Might Be the Next Dimension of Scaling: Generalization, Adaptive Computation, and Attention Residuals in Looped Transformers</i></td></tr>
+            <tr><td>11:05&ndash;11:15 AM</td><td><b>Oral:</b> <i>MiniCorp: The Last Mile of the AI Agent Firm</i><br>Presented by Jingying Zeng</td></tr>
+            <tr><td>11:15&ndash;11:25 AM</td><td><b>Oral:</b> <i>How Do AI Agents Spend Your Money? Analyzing and Predicting Token Cost in Agentic Coding Tasks</i><br>Presented by Longju Bai</td></tr>
+            <tr><td>11:25 AM&ndash;12:00 PM</td><td><b>Keynote: Wei Xu</b> (Georgia Tech)<br><i>TL;DR for LLMs: Agent Meets Checklist for Long-Context Tasks</i></td></tr>
+            <tr><td>12:00&ndash;1:30 PM</td><td>Lunch Break</td></tr>
+            <tr><td>1:30&ndash;2:05 PM</td><td><b>Keynote: Chenyang Zhao</b> (RadixArk)<br><i>Serving Omni-Modal Models at Scale: Systems Design and Lessons from SGLang Omni</i></td></tr>
+            <tr><td>2:05&ndash;2:40 PM</td><td><b>Keynote: Pan Lu</b> (Stanford University)<br><i>Building Modular AI Agents for Scientific Discovery</i></td></tr>
+            <tr><td>2:40&ndash;2:50 PM</td><td><b>Oral:</b> <i>Not All Turns Are Equally Hard: Adaptive Thinking Budgets For Efficient Multi-Turn Reasoning in Agents</i><br>Presented by Neharika Jali</td></tr>
+            <tr><td>2:50&ndash;3:00 PM</td><td><b>Oral:</b> <i>Prefill, Decode, and Context: A Measured Energy Law for Agentic LLM Serving</i><br>Presented by Vince Wu</td></tr>
+            <tr><td>3:00&ndash;4:30 PM</td><td>Poster Session II (coffee break 3:30&ndash;4:00 PM)</td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
